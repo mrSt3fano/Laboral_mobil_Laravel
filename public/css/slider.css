@@ -1,0 +1,106 @@
+
+.main-banner {
+    position: relative;
+    overflow: hidden;
+}
+.main-banner.fullH {
+    height: 500px;
+}
+.main-banner.partialH {
+    height: 500px;
+}
+.main-banner-item {
+    width: 100%;
+    text-align: left;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top;
+    height: inherit;
+
+}
+.main-banner-item .contenedor{ width:1050px; margin:0 auto;}
+.main-banner .more1:hover{ background:#FFF; color:#333;}
+.main-banner .inner {
+   /* display: -webkit-flex;
+    display: flex;
+    -webkit-justify-content: center;
+    justify-content: center;
+    -webkit-flex-direction: column;
+    flex-direction: column;
+    -webkit-align-items: center;
+    align-items: center;*/
+    position: absolute;
+    top: 195px;
+    left: 0;
+    width: 550px;
+    margin: 0 auto;
+    height: inherit;
+    color: #fff;
+}
+.main-banner .more1{
+	    /* border: 2px solid #FFF; */
+    padding: 8px 45px;
+    border-radius: 25px;
+    color: #FFF;
+    font-size: 15px;
+    margin: 20px 0;
+    display: inline-block;
+    background: #2fd4da;
+	}
+.main-banner h2 {
+text-align: left;
+    font-size: 42px;
+    line-height: 1;
+    color: #2fd4da;
+    font-weight: 7000;
+    margin: 0;
+    /* text-shadow: 1px 1px 30px #6f6f6f; */
+}
+
+.subtit{
+	font-size:48px;
+	color:#002e5b;
+}
+.main-banner .autor{ color:#3d404b;}
+@media only screen and (max-width: 767px) {
+    .main-banner h2 {
+        font-size: 40px;
+    }
+    .wrapper {
+        height: 80% !important;
+    }
+}
+.main-banner p {
+    font-size: 16px;
+    font-weight: 100;
+ 
+
+}
+
+.main-banner.cycle-slideshow p {
+    margin: 0.5em 0 0.6em;
+}
+                     
+.cycle-prev, .cycle-next {
+    width: 22px;
+    height: 36px;
+    background-image: url('../images/arrows.png?1436116134');
+    position: absolute;
+    display: block;
+    top: 50%;
+    left: 50%;
+    transform: scaleX(-50%);
+    z-index: 999;
+    cursor: pointer;
+}
+
+.cycle-prev {
+    margin-left: -585px;
+    background-position: 0 0;
+}
+
+.cycle-next {
+    margin-left: 563px;
+    background-position: -22px 0;
+}
+                

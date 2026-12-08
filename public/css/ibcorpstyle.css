@@ -1,0 +1,76 @@
+@charset "utf-8";
+/* CSS Document */
+hr.parafooter{    /* estetica para el hr del footer */
+  background-color:#FFFFFF;
+}
+
+footer{     /* estetica para el footer */
+  background-color:#071e40;
+}
+
+span.tit-p{		/* titulos de articulos/parrafos en negrita */
+	font-weight:bold;
+}
+
+p.cont-p{		/* contenido justificado para los parrafos */
+	text-align:justify;
+}
+
+p.vermas-p{		/* estetica para el link ver mas */
+	background-color:#071e40;
+}
+
+img.effect{
+-webkit-transition: transform 0.4s ease-in-out 0.1s;
+-ms-transition: transform 0.4s ease-in-out 0.1s;
+-o-transition: all .2s ease-in-out;
+}
+
+.transition {
+    -webkit-transform: scale(1.1); 
+    -moz-transform: scale(1.1);
+    -o-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+.inp{ /* estilo del input */
+  border-top:none;
+  border-left:none;
+  border-right:none;
+  border-bottom-color:#071e40;
+}
+
+
+.p-executive-coaching{
+  color:white;
+}
+
+a:link{
+  text-decoration: none;
+}
+
+a:visited{
+  text-decoration: none;
+}
+
+a:hover{
+  color: #0085B0;
+    text-decoration: none;
+}
+
+a:active{
+  text-decoration: none;
+    color: black;
+}
+
+.top-nav-collapse {
+    background-color: #7d8488;
+}
+.navbar:not(.top-nav-collapse) {
+    background: transparent;
+}
+@media (max-width: 768px) {
+    .navbar:not(.top-nav-collapse) {
+        background: #7d8488;
+    }
+}

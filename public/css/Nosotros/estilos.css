@@ -1,0 +1,569 @@
+/* Inicio de Principal*/
+* {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+   align-items: center;}
+
+
+body {
+  font-family: "open Sans", sans-serif;
+  background-size: cover;
+  background-attachment: fixed;
+  font-size: 10px;
+}
+
+/*Inicio de Header*/
+  header{
+    background: #054d7b;
+    margin: 0;
+    padding: 10px;
+    color: #fff;
+    justify-content: flex-end;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap; }
+
+header .direccion{
+  font-family: sans-serif;
+  font-size: 13px;
+  margin-right: 15px;
+  padding: 0;
+}
+
+header .telefono{
+  font-family: bold;
+  font-size: 14px;
+  padding: 0;
+  margin-right: 15px;
+}
+
+
+header img{
+  margin-bottom: -3px;
+  margin-right: 6px;
+  padding: 0;
+  margin-top: 0;
+}
+
+/*Fin de Header*/
+
+body .contenedorMenu{
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+   justify-content: space-between;
+}
+
+
+body .contenedorMenu img{
+     display: flex;
+      flex-wrap: wrap;
+      margin: 0;
+      padding: 20px;
+      height: 65px;
+      padding: 10px;
+}
+
+body .contenedorMenu nav{
+  align-content: center;
+}
+
+body .contenedorMenu nav .menuPrincipal{
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+
+}
+
+body .contenedorMenu nav ul a {
+  text-decoration: none;
+  font-size: 14px;
+  font-family: sans-serif;
+  font-weight: bold;
+  margin-left: 15px;
+  margin-right: 30px;
+
+}
+
+body .contenedorMenu nav ul a:hover {
+  color: #3fbfc3;
+
+}
+body .contenedorMenu nav ul{
+ 
+}
+body .contenedorMenu nav ul{
+  padding: 10px;
+}
+
+
+/* REDES */
+#redes{ float:right; margin:0px 0 0 0; align-items: center;}
+.unstyled-list li{
+  list-style:none;
+  display:inline-block;
+}
+.unstyled-list li a{ display:block; }
+.unstyled-list{
+    align-items: center;
+  margin:0px 0 0  0;
+  padding:0;
+  float:left;
+}
+.unstyled-list li a span{
+  width:40px;
+  height:42px;
+  display:inline-block;
+  background:url(http://corporacionibgroup.blogspot.es/media/cache/resolve/media/files/01/459/043/2017/06/1496964847_menu-redes.png) no-repeat 0px 0px;
+}
+.unstyled-list li a.linkedin span{
+  background-position: -45px 0px;
+}
+.unstyled-list li a.linkedin span:hover{
+  background-position: -45px -40px;
+}
+.unstyled-list li a.blog span{
+  background-position: -3px 0px;
+}
+.unstyled-list li a.blog span:hover{
+  background-position: -3px -40px;
+}
+
+.unstyled-list li a.contacto span{
+  background-position: -89px 0px;
+}
+.unstyled-list li a.contacto span:hover{
+  background-position: -89px -40px;
+}
+
+
+/* Fin de Principal*/
+
+/*Inicio de slider*/
+
+
+
+body .slider img{
+  width: 100%;  
+  height: 250px;
+  display: block;
+}
+
+
+body .slider{
+  position: relative;
+}
+
+:hover .overlay{
+  height: 100%;
+}
+
+body .slider img{
+  width: 100%;
+  height: 250px;
+   display: block;
+}
+
+/*body .titulo-animated{
+  display: none;
+}
+*/
+body .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  overflow: hidden;
+  width: 100%;
+  height: 0%;
+  transition: .5s ease;
+
+}
+
+body .titulo-animated {
+  font-size: 32px;
+  white-space: nowrap; 
+  color: #000000;
+/*  font-size: 20px;*/
+  position: absolute;
+  overflow: hidden;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%);
+}
+
+body .parrafo{
+  background: #0000;
+  opacity: 0.8;
+  width: 100%;
+   position: absolute;
+  text-align: center;
+  top: 67%;
+  left: 77%;
+align-items: center;
+  transform: translate(-50%, -50%);
+  -ms-transform: translate(-50%, -50%); 
+}
+body .parrafo p{
+  font-size: 15px;
+  font-weight: bold;
+  position: absolute;
+  /*overflow: hidden;*/
+   width: 100% auto;
+
+ 
+}
+
+body .parrafo-central{
+  padding: 20px 120px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+  }
+
+body .parrafo-central p{
+  color:  #34495e  ;
+}
+
+body .formula{
+  width: 100%;
+  align-items: center;
+  align-content: center;
+
+}
+
+body .formula img{
+  padding: 0 180px;
+}
+
+body .consultores{
+  padding: 10px 150px;
+  text-align: center;
+}
+
+body .consultores h3{
+  font-family: "Montserrat",sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color:   #141552 ;
+}
+
+
+body .consultores{
+      padding: 20px 120px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+}
+body .consultores p{
+  color:  #34495e;
+}
+
+
+/*Reclutadores*/
+body .reclutadores{
+  padding: 10px 150px;
+  text-align: center;
+}
+
+body .reclutadores h3{
+  font-family: "Montserrat",sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color:   #141552
+}
+
+
+body .reclutadores{
+      padding: 20px 120px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+}
+body .reclutadores p{
+  color:  #34495e  ;
+}
+
+/*Procesos*/
+
+body .procesos{
+  padding: 10px 150px;
+  text-align: center;
+}
+
+body .procesos h3{
+  font-family: "Montserrat",sans-serif;
+  font-size: 22px;
+  text-align: center;
+  color:   #141552
+}
+
+
+body .procesos{
+      padding: 20px 120px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+}
+body .procesos p{
+  color:  #34495e  ;
+}
+
+/* Inicio footer*/
+body .footer{
+    background-color: #444;
+  padding: 12px;
+    display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content:space-around;
+  font-size: 14px;
+}
+
+body .footer a{
+text-decoration: none;
+  color: #fff;  
+}
+
+body .footer a:hover{
+    text-decoration: none;
+  color: #7FFF00; 
+  font-size: 15px;
+}
+
+/*Fin de Footer*/
+
+/* Configuración Responsive*/
+
+@media screen and (max-width: 990px) {
+
+  .contenedorMenu{
+    flex-direction: column;
+  }
+
+  .contenedorMenu .unstyled-list{
+    order: 1;  
+  }
+
+  .contenedorMenu .menuPrincipal{
+    order: 2;
+    margin: 0 auto;
+  }
+
+  }
+
+@media screen and (max-width: 878px) {
+  body .footer a{
+      margin-right: 15px;
+  }
+}
+
+@media screen and (max-width: 878px) {
+  body .parrafo-central{
+  padding: 20px 90px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+  }
+
+  body .consultores{
+  padding: 20px 90;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .reclutadores{
+  padding: 20px 90;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .procesos{
+  padding: 20px 90;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+
+body .formula img{
+  padding: 0 80px;
+}
+
+}
+
+@media screen and (max-width: 713px){
+  body .formula img{
+  padding: 0 60px;
+}
+
+body .contenedorMenu .menuPrincipal ul{
+  display: flex;
+    align-items: center;
+     flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+}
+}
+
+@media screen and (max-width: 685px){
+  body .formula img{
+  padding: 0 40px;
+}
+}
+
+@media screen and (max-width: 658px){
+  body .formula img{
+  padding: 0 25px;
+}
+}
+
+@media screen and (max-width: 625px){
+  body .formula img{
+  padding: 0 15px;
+}
+}
+
+@media screen and (max-width: 620px){
+  body .formula img{
+  padding: 0 5px;
+  /*height: 110px;*/
+}
+}
+
+@media screen and (max-width: 595px) {
+  body .parrafo-central{
+  padding: 20px 70px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+  }
+
+  body .consultores{
+  padding: 20px 80px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .reclutadores{
+  padding: 20px 80px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .procesos{
+  padding: 20px 80px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+
+  body .formula img{
+  padding: 0 0px;
+}
+
+}
+
+
+@media screen and (max-width: 510px) {
+  body .parrafo-central{
+  padding: 20px 43px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+  }
+
+  body .consultores{
+  padding: 20px 60px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .reclutadores{
+  padding: 20px 60px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .procesos{
+  padding: 20px 60px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+
+body .contenedorMenu .menuPrincipal ul{
+  display: flex;
+    align-items: center;
+     flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+}
+
+}
+
+@media screen and (max-width: 390px) {
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column; 
+
+  }
+
+  body .consultores{
+  padding: 20px 40px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .reclutadores{
+  padding: 20px 40px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+  body .procesos{
+  padding: 20px 40px;
+  text-align: justify;
+  font-size: 14px;
+  line-height: 30px;
+
+}
+
+
+  body .footer{
+    display: flex;
+    align-items: center;
+     flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column; 
+
+  }
+
+  body .contenedorMenu .menuPrincipal ul{
+  display: flex;
+    align-items: center;
+     flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: row;
+}
+}
+
+
+  /*Fin de Responsive*/

@@ -1,0 +1,410 @@
+/* ==========================================
+   DROPDOWN DE PERFIL
+   ========================================== */
+.profile-dropdown {
+    position: relative;
+}
+
+.profile-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.75rem;
+    background: var(--gray-50);
+    border-color: var(--gray-400);
+    border: 1px solid var(--gray-300);
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+
+    text-decoration: none; /* Elimina el subrayado */
+    display: inline-block;
+    text-decoration: none;
+    color: black; /* O el color que prefieras */
+}
+
+.profile-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-700);
+}
+
+.icon-arrow {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+    transition: transform 0.2s;
+}
+
+.profile-dropdown.active .icon-arrow {
+    transform: rotate(180deg);
+}
+
+/* ==========================================
+   MENÚ DESPLEGABLE
+   ========================================== */
+.profile-menu {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 0;
+    background: white;
+    border: 1px solid var(--gray-200);
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+    min-width: 280px;
+    z-index: 50;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: all 0.2s ease;
+}
+
+.profile-dropdown.active .profile-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* Header del menú */
+.profile-header {
+    padding: 1rem;
+    border-bottom: 1px solid var(--gray-200);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.profile-header img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-info strong {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gray-900);
+}
+
+.profile-info span {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+}
+
+/* Opciones del menú */
+.profile-options {
+    list-style: none;
+    padding: 0.5rem 0;
+}
+
+.profile-options li {
+    margin: 0;
+}
+
+.profile-options li.divider {
+    height: 1px;
+    background: var(--gray-200);
+    margin: 0.5rem 0;
+}
+
+.profile-options a {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    color: var(--gray-700);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: background 0.2s;
+}
+
+.profile-options a:hover {
+    background: var(--gray-50);
+}
+
+.profile-options a .icon {
+    font-size: 1.25rem;
+    width: 24px;
+    text-align: center;
+}
+
+.profile-options a .count {
+    margin-left: auto;
+    background: var(--gray-200);
+    color: var(--gray-700);
+    padding: 0.125rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.profile-options a .count.badge-alert {
+    background: var(--danger);
+    color: white;
+}
+
+.profile-options a.logout {
+    color: var(--danger);
+}
+
+.profile-options a.logout:hover {
+    background: #fee2e2;
+}
+
+/* ==========================================
+   SECCIONES DE PERFIL (Postulaciones, etc.)
+   ========================================== */
+.profile-section {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 200;
+    padding: 2rem;
+    overflow-y: auto;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.profile-section .container {
+    max-width: 900px;
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: var(--shadow-xl);
+    margin: 2rem auto;
+    animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.section-header h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--gray-900);
+}
+
+.close-section {
+    background: transparent;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--gray-500);
+    padding: 0.25rem;
+    line-height: 1;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.close-section:hover {
+    background: var(--gray-100);
+    color: var(--gray-900);
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
+@media (max-width: 768px) {
+    .profile-name {
+        display: none;
+    }
+
+    .profile-menu {
+        right: -1rem;
+        min-width: 260px;
+    }
+
+    .profile-section {
+        padding: 1rem;
+    }
+
+    .profile-section .container {
+        padding: 1.5rem;
+        margin: 1rem auto;
+    }
+}
+
+/* ==========================================
+   SIDEBAR DERECHO - INFORMACIÓN ESTÁTICA
+   ========================================== */
+.info-sidebar {
+    background: white;
+    border-radius: 8px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 100px;
+}
+
+.info-sidebar .company-logo {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+    display: block;
+    object-fit: contain;
+}
+
+.info-sidebar .company-name {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #1e3a8a;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.info-sidebar .company-subtitle {
+    font-size: 1rem;
+    color: #6b7280;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.info-sidebar-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.btn-primary-sidebar {
+    padding: 0.875rem 1.5rem;
+    background: #1e3a8a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-primary-postular {
+    padding: 0.875rem 1.5rem;
+    /* Verde claro pero profesional */
+    background: #10b981;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block; /* Asegura que el padding funcione si es un <a> */
+
+    /* Animación suave */
+    transition:
+        background-color 0.3s ease,
+        transform 0.1s;
+}
+
+.btn-primary-postular:hover {
+    /* Se aclara un poco al pasar el mouse */
+    background: #34d399;
+    /* Opcional: un ligero efecto de elevación */
+    transform: translateY(-1px);
+}
+
+.btn-primary-postular:active {
+    /* Efecto de pulsado */
+    transform: translateY(0px);
+}
+
+.btn-primary-sidebar:hover {
+    background: #1e40af;
+}
+
+.btn-secondary-sidebar {
+    padding: 0.875rem 1.5rem;
+    background: white;
+    color: #1e3a8a;
+    border: 1px solid #1e3a8a;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-align: center;
+    text-decoration: none;
+}
+
+.btn-secondary-sidebar:hover {
+    background: #f3f4f6;
+}
+
+.info-sidebar-section {
+    padding-top: 1.5rem;
+    border-top: 1px solid #e5e7eb;
+}
+
+.info-sidebar-section h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 1rem;
+}
+
+.info-sidebar-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.info-sidebar-section li {
+    margin-bottom: 0.75rem;
+}
+
+.info-sidebar-section a {
+    color: #1e3a8a;
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.2s;
+}
+
+.info-sidebar-section a:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
+
+/* ==========================================
+   RESPONSIVE
+   ========================================== */
