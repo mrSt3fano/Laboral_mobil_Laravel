@@ -1,32 +1,38 @@
 <?php
 
 use App\Http\Controllers\Api\AuthController;
+use App\Http\Controllers\Api\PostulacionController;
 use App\Http\Controllers\Api\ProfileController;
-use App\Http\Controllers\JSON;
-use App\Http\Controllers\Postulaciones;
-use App\Http\Controllers\Publicar;
-use Illuminate\Http\Request;
+use App\Http\Controllers\Api\TrabajoController;
+use App\Http\Controllers\Api\UserAdminController;
 use Illuminate\Support\Facades\Route;
 
 Route::post('/login', [AuthController::class, 'login']);
 Route::post('/register', [AuthController::class, 'register']);
 
 Route::middleware('auth:sanctum')->group(function () {
-
-    Route::get('/trabajos/{id}/postulaciones', [Postulaciones::class, 'byTrabajo']);
-    
-    Route::get('/user', function (Request $request) {
-        return $request->user();
-    });
+    Route::get('/user', [ProfileController::class, 'show']);
     Route::post('/logout', [AuthController::class, 'logout']);
 
-    Route::get('/trabajos', [JSON::class, 'show']);
-    Route::post('/trabajos', [Publicar::class, 'store']);
+    // Trabajos
+    Route::get('/trabajos', [TrabajoController::class, 'index']);
+    Route::post('/trabajos', [TrabajoController::class, 'store']);
+    Route::put('/trabajos/{id}', [TrabajoController::class, 'update']);
+    Route::patch('/trabajos/{id}/estado', [TrabajoController::class, 'toggleEstado']);
+    Route::delete('/trabajos/{id}', [TrabajoController::class, 'destroy']);
 
-    Route::get('/postulaciones', [Postulaciones::class, 'index']);
-    Route::post('/postulaciones', [Postulaciones::class, 'store']);
+    // Postulaciones
+    Route::get('/postulaciones', [PostulacionController::class, 'index']);
+    Route::post('/postulaciones', [PostulacionController::class, 'store']);
+    Route::get('/trabajos/{id}/postulaciones', [PostulacionController::class, 'byTrabajo']);
+    Route::patch('/postulaciones/{id}/estado', [PostulacionController::class, 'updateEstado']);
 
+    // Perfil
     Route::patch('/profile', [ProfileController::class, 'update']);
     Route::put('/password', [ProfileController::class, 'updatePassword']);
     Route::delete('/profile', [ProfileController::class, 'destroy']);
+
+    // Gestión de usuarios (Solo Rol 1)
+    Route::get('/usuarios', [UserAdminController::class, 'index']);
+    Route::patch('/usuarios/{id}', [UserAdminController::class, 'update']);
 });
