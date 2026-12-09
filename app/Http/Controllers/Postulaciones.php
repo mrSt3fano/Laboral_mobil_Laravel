@@ -56,4 +56,20 @@ class Postulaciones extends Controller
             ], 500);
         }
     }
+
+    public function byTrabajo(Request $request, $trabajoId)
+    {
+        if ((int) $request->user()->rol !== 1) {
+            return response()->json([
+                'message' => 'No autorizado para ver postulantes.',
+            ], 403);
+        }
+
+        $postulaciones = Aplicacion::with('usuario:id,name,email')
+            ->where('trabajo_id', $trabajoId)
+            ->latest()
+            ->get();
+
+        return response()->json($postulaciones, 200);
+    }
 }
